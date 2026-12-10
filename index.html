@@ -1,0 +1,1453 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NABILA REVALIA ANDINI | Profil & Tugas Kuliah</title>
+  <meta name="description" content="Beranda profil Nabila Revalia Andini, galeri foto, dan kumpulan tugas kuliah FPIK ULM.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f6f9ff;
+      --surface: #ffffff;
+      --ink: #1b2432;
+      --muted: #526075;
+      --blue: #5f88c7;       /* Biru polkadot backdrop & atap kampus */
+      --blue-soft: #e6effd;
+      --yellow: #fce883;     /* Kuning pastel cardigan & rumah */
+      --yellow-soft: #fff9db;
+      --coral: #ff7a59;
+      --border: 2.5px solid #1b2432;
+      --shadow: 5px 5px 0 #1b2432;
+      --shadow-sm: 3px 3px 0 #1b2432;
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 86px;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: var(--ink);
+      background-color: var(--bg);
+      background-image: radial-gradient(rgba(95, 136, 199, 0.16) 2px, transparent 2px);
+      background-size: 26px 26px;
+      line-height: 1.65;
+    }
+
+    h1, h2, h3, h4, .brand {
+      font-family: 'Fredoka', sans-serif;
+      margin-top: 0;
+      letter-spacing: 0.2px;
+    }
+
+    a { color: #2b59a2; }
+
+    /* Navbar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: var(--yellow);
+      border-bottom: var(--border);
+      padding: 12px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      text-decoration: none;
+      color: var(--ink);
+      font-size: 1.25rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .brand-dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: var(--blue);
+      border: 2px solid var(--ink);
+      display: inline-block;
+      flex: none;
+    }
+
+    .topbar nav {
+      display: flex;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      gap: 8px;
+      padding: 2px;
+      max-width: 100%;
+    }
+
+    .topbar nav a {
+      text-decoration: none;
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 6px 13px;
+      background: var(--surface);
+      border: 2px solid var(--ink);
+      border-radius: 999px;
+      box-shadow: 2px 2px 0 var(--ink);
+      white-space: nowrap;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    .topbar nav a:hover {
+      background: var(--blue);
+      color: #fff;
+      transform: translate(-1px, -1px);
+    }
+
+    main {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+
+    /* Hero */
+    .hero {
+      display: grid;
+      grid-template-columns: 270px 1fr;
+      gap: 32px;
+      align-items: center;
+      background: var(--surface);
+      border: var(--border);
+      border-radius: 26px;
+      padding: 32px;
+      box-shadow: var(--shadow);
+      margin-bottom: 32px;
+    }
+
+    .hero-foto-wrap {
+      width: 250px;
+      height: 250px;
+      margin: 0 auto;
+      border-radius: 50%;
+      padding: 10px;
+      background: var(--blue);
+      background-image: radial-gradient(#ffffff 18%, transparent 19%);
+      background-size: 48px 48px;
+      border: var(--border);
+      box-shadow: var(--shadow);
+      position: relative;
+    }
+
+    .hero-foto {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 24%;
+      border: var(--border);
+      display: block;
+      background: var(--blue-soft);
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: var(--yellow);
+      border: 2px solid var(--ink);
+      border-radius: 999px;
+      padding: 4px 14px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.85rem, 4vw, 2.7rem);
+      line-height: 1.15;
+      margin-bottom: 12px;
+    }
+
+    .hero-tagline {
+      color: var(--muted);
+      font-size: 1.02rem;
+      margin: 0 0 22px;
+      max-width: 560px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.92rem;
+      padding: 9px 18px;
+      border: var(--border);
+      border-radius: 12px;
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+      transition: transform 0.15s ease;
+    }
+
+    .btn-primary { background: var(--coral); color: #fff; }
+    .btn-secondary { background: var(--blue-soft); color: var(--ink); }
+    .btn-yellow { background: var(--yellow); color: var(--ink); }
+    .btn:hover { transform: translate(-2px, -2px); }
+
+    /* Section Card */
+    .blok {
+      background: var(--surface);
+      border: var(--border);
+      border-radius: 24px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+      margin-bottom: 32px;
+    }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .section-head h2 {
+      margin: 0;
+      font-size: 1.6rem;
+      background: var(--yellow);
+      padding: 4px 16px;
+      border: 2px solid var(--ink);
+      border-radius: 12px;
+      box-shadow: 3px 3px 0 var(--ink);
+    }
+
+    .section-sub {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    /* Biodata */
+    .biodata-wrap {
+      display: grid;
+      grid-template-columns: 230px 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .biodata-foto-card {
+      margin: 0;
+      background: var(--yellow-soft);
+      border: var(--border);
+      border-radius: 18px;
+      padding: 10px;
+      box-shadow: var(--shadow-sm);
+      text-align: center;
+    }
+
+    .biodata-foto-card img {
+      width: 100%;
+      height: 290px;
+      object-fit: cover;
+      object-position: center 22%;
+      border-radius: 12px;
+      border: 2px solid var(--ink);
+      display: block;
+      background: var(--blue-soft);
+    }
+
+    .biodata-foto-card figcaption {
+      margin-top: 8px;
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    .biodata-list {
+      margin: 0;
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      gap: 10px 12px;
+    }
+
+    .biodata-list dt {
+      font-weight: 700;
+      font-size: 0.92rem;
+      padding: 10px 14px;
+      background: var(--blue-soft);
+      border: 2px solid var(--ink);
+      border-radius: 10px;
+    }
+
+    .biodata-list dd {
+      margin: 0;
+      font-size: 0.95rem;
+      padding: 10px 14px;
+      background: #fff;
+      border: 2px solid var(--ink);
+      border-radius: 10px;
+      overflow-wrap: anywhere;
+    }
+
+    /* Favorit */
+    .favorit {
+      display: grid;
+      grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+      gap: 20px;
+      margin-top: 24px;
+      align-items: start;
+    }
+
+    .fav-kartu {
+      background: var(--yellow-soft);
+      border: var(--border);
+      border-radius: 18px;
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .fav-kartu h3 {
+      font-size: 1.2rem;
+      margin-bottom: 6px;
+    }
+
+    .fav-judul {
+      margin: 6px 0 10px;
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+
+    .fav-lagu iframe {
+      display: block;
+      width: 100%;
+      border: 2px solid var(--ink);
+      border-radius: 12px;
+      background: #000;
+    }
+
+    .fav-link {
+      margin: 10px 0 0;
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+
+    .fav-film img {
+      display: block;
+      width: 100%;
+      max-width: 220px;
+      aspect-ratio: 2 / 3;
+      object-fit: cover;
+      border: 2px solid var(--ink);
+      border-radius: 12px;
+      margin: 8px auto 0;
+      background: var(--blue-soft);
+    }
+
+    .fav-film .fav-judul {
+      text-align: center;
+      margin: 10px 0 0;
+    }
+
+    /* Galeri 2x2 */
+    .galeri-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .galeri-item {
+      margin: 0;
+      background: #fffdf8;
+      border: var(--border);
+      border-radius: 18px;
+      padding: 10px;
+      box-shadow: var(--shadow-sm);
+      cursor: zoom-in;
+      transition: transform 0.18s ease;
+    }
+
+    .galeri-item:hover { transform: translateY(-4px); }
+
+    .galeri-item img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 2px solid var(--ink);
+      display: block;
+      background: var(--blue-soft);
+    }
+
+    .galeri-item figcaption {
+      margin-top: 10px;
+      font-weight: 700;
+      font-size: 0.96rem;
+      text-align: center;
+    }
+
+    .galeri-ket {
+      margin: 2px 0 0;
+      font-size: 0.84rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    /* Tombol Pilih Foto Preview (otomatis muncul jika file lokal belum terbaca) */
+    .foto-pick-box {
+      margin-top: 8px;
+      padding: 7px 10px;
+      border-radius: 10px;
+      background: var(--yellow);
+      border: 1.5px solid var(--ink);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-align: center;
+      cursor: pointer;
+    }
+
+    .foto-pick-box label {
+      cursor: pointer;
+      display: block;
+      text-decoration: underline;
+    }
+
+    .foto-pick-box input {
+      display: none;
+    }
+
+    /* Blok Tugas 1 - 5 */
+    .tugas-blok {
+      background: var(--surface);
+      border: var(--border);
+      border-radius: 24px;
+      box-shadow: var(--shadow);
+      margin-bottom: 32px;
+      overflow: hidden;
+    }
+
+    .tugas-head {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 16px 24px;
+      background: var(--blue);
+      color: #fff;
+      border-bottom: var(--border);
+    }
+
+    .tugas-no {
+      flex: none;
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: var(--yellow);
+      color: var(--ink);
+      border: var(--border);
+      box-shadow: 2px 2px 0 var(--ink);
+      display: grid;
+      place-items: center;
+      font-family: 'Fredoka', sans-serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+    }
+
+    .tugas-head h2 {
+      margin: 0;
+      font-size: clamp(1.15rem, 2.6vw, 1.55rem);
+      color: #fff;
+    }
+
+    .tugas-body { padding: 24px; }
+
+    .tugas-desc {
+      margin: 0 0 18px;
+      color: var(--muted);
+      max-width: 68ch;
+    }
+
+    .bagian {
+      margin-top: 26px;
+      padding-top: 20px;
+      border-top: 2px dashed #cbd5e1;
+    }
+
+    .bagian:first-child {
+      margin-top: 0;
+      padding-top: 0;
+      border-top: 0;
+    }
+
+    .bagian > h3 {
+      display: inline-block;
+      font-size: 1.1rem;
+      background: var(--yellow);
+      padding: 6px 14px;
+      border: 2px solid var(--ink);
+      border-radius: 10px;
+      box-shadow: 2px 2px 0 var(--ink);
+      margin-bottom: 12px;
+    }
+
+    .sub { margin-top: 18px; }
+    .sub:first-child { margin-top: 0; }
+
+    .sub-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .sub-bar h4 {
+      margin: 0;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .sub-bar h4::before {
+      content: "";
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      background: var(--coral);
+      border: 2px solid var(--ink);
+      flex: none;
+    }
+
+    .sub-bar a {
+      font-size: 0.86rem;
+      font-weight: 700;
+    }
+
+    .embed, .kosong, .gh, .xl {
+      border: var(--border);
+      border-radius: 16px;
+      box-shadow: var(--shadow-sm);
+      background: var(--surface);
+      overflow: hidden;
+    }
+
+    .embed iframe {
+      display: block;
+      width: 100%;
+      border: 0;
+      height: var(--h, 620px);
+      background: #fff;
+    }
+
+    .kosong {
+      padding: 22px 18px;
+      text-align: center;
+      border-style: dashed;
+      box-shadow: none;
+      background: var(--yellow-soft);
+    }
+
+    .kosong p { margin: 4px 0; font-size: 0.92rem; }
+    .kosong code {
+      background: var(--yellow);
+      border: 1.5px solid var(--ink);
+      padding: 1px 6px;
+      border-radius: 6px;
+      font-weight: 700;
+    }
+
+    .gh { padding: 18px; }
+    .gh-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .gh-head strong {
+      font-family: 'Fredoka', sans-serif;
+      font-size: 1.05rem;
+      overflow-wrap: anywhere;
+    }
+
+    .gh-isi {
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 2px dashed #cbd5e1;
+      max-height: 560px;
+      overflow: auto;
+    }
+
+    .gh-isi img { max-width: 100%; }
+    .gh-isi pre {
+      overflow: auto;
+      background: var(--bg);
+      padding: 12px;
+      border-radius: 10px;
+      border: 1.5px solid #cbd5e1;
+    }
+    .gh-isi table { border-collapse: collapse; display: block; overflow: auto; }
+    .gh-isi td, .gh-isi th { border: 1.5px solid var(--ink); padding: 5px 10px; }
+
+    /* Excel Viewer */
+    .xl-note {
+      margin: 0;
+      padding: 10px 14px;
+      background: var(--blue-soft);
+      border-bottom: 2px solid var(--ink);
+      font-size: 0.84rem;
+      font-weight: 600;
+    }
+
+    .xl-tabs {
+      display: flex;
+      gap: 6px;
+      padding: 10px 12px 0;
+      background: var(--yellow);
+      border-bottom: 2px solid var(--ink);
+      overflow-x: auto;
+    }
+
+    .xl-tabs button {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      border: 2px solid var(--ink);
+      border-bottom: 0;
+      border-radius: 10px 10px 0 0;
+      background: var(--yellow-soft);
+      color: var(--ink);
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .xl-tabs button[aria-selected="true"] {
+      background: #fff;
+      font-weight: 700;
+    }
+
+    .xl-isi {
+      overflow: auto;
+      max-height: 540px;
+    }
+
+    .xl-isi table {
+      border-collapse: collapse;
+      font-size: 0.86rem;
+      min-width: 100%;
+    }
+
+    .xl-isi th, .xl-isi td {
+      border: 1px solid #cbd5e1;
+      padding: 6px 10px;
+      white-space: nowrap;
+      text-align: left;
+    }
+
+    .xl-isi thead th, .xl-isi tr:first-child td {
+      background: var(--blue-soft);
+      font-weight: 700;
+    }
+
+    .xl-status {
+      margin: 0;
+      padding: 20px;
+      text-align: center;
+      color: var(--muted);
+    }
+
+    /* Footer */
+    .footer {
+      text-align: center;
+      padding: 22px 16px;
+      background: var(--ink);
+      color: #fff;
+      font-size: 0.92rem;
+      border-top: var(--border);
+    }
+
+    .footer p { margin: 0; }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(15, 23, 42, 0.85);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .lightbox[hidden] { display: none; }
+
+    .lightbox figure {
+      margin: 0;
+      max-width: 780px;
+      width: 100%;
+      background: var(--surface);
+      border: var(--border);
+      border-radius: 20px;
+      padding: 14px;
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+
+    .lightbox img {
+      max-width: 100%;
+      max-height: 75vh;
+      object-fit: contain;
+      border-radius: 12px;
+      display: block;
+      margin: 0 auto;
+    }
+
+    .lightbox figcaption {
+      margin-top: 10px;
+      font-weight: 700;
+      font-size: 1rem;
+    }
+
+    .lb-tutup {
+      position: absolute;
+      top: 18px;
+      right: 22px;
+      width: 44px;
+      height: 44px;
+      font-size: 1.7rem;
+      line-height: 1;
+      border: var(--border);
+      border-radius: 50%;
+      background: var(--yellow);
+      color: var(--ink);
+      cursor: pointer;
+      font-weight: 700;
+    }
+
+    @media (max-width: 760px) {
+      .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 24px 20px;
+      }
+      .hero-actions { justify-content: center; }
+      .biodata-wrap { grid-template-columns: 1fr; }
+      .biodata-foto-card { max-width: 240px; margin: 0 auto; }
+      .biodata-list { grid-template-columns: 1fr; }
+      .favorit { grid-template-columns: 1fr; }
+      .galeri-grid { grid-template-columns: 1fr; }
+      .tugas-head { padding: 14px 18px; }
+      .tugas-body { padding: 18px; }
+      .embed iframe { height: var(--hm, 500px); }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <a class="brand" href="#beranda">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <span id="brandName">NABILA REVALIA ANDINI</span>
+    </a>
+    <nav aria-label="Navigasi utama">
+      <a href="#biodata">Biodata</a>
+      <a href="#galeri">Galeri</a>
+      <a href="#tugas-1">Tugas 1</a>
+      <a href="#tugas-2">Tugas 2</a>
+      <a href="#tugas-3">Tugas 3</a>
+      <a href="#tugas-4">Tugas 4</a>
+      <a href="#tugas-5">Tugas 5</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="beranda" class="hero">
+      <div class="hero-foto-wrap" id="heroFotoWrap">
+        <img id="heroFoto" class="hero-foto" src="assets/foto/foto_profil_nabila.jpg" alt="Foto profil Nabila Revalia Andini" width="250" height="250">
+      </div>
+      <div>
+        <span class="hero-badge" id="heroProdi">Sosial Ekonomi Perikanan · FPIK ULM</span>
+        <h1 id="heroNama">NABILA REVALIA ANDINI</h1>
+        <p id="heroTagline" class="hero-tagline"></p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#biodata">Lihat Biodata</a>
+          <a class="btn btn-secondary" href="#galeri">Galeri Foto</a>
+          <a class="btn btn-yellow" href="#tugas-1">Daftar Tugas</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Biodata -->
+    <section id="biodata" class="blok">
+      <div class="section-head">
+        <h2>Biodata Diri</h2>
+        <p class="section-sub">Informasi singkat tentang saya</p>
+      </div>
+      <div class="biodata-wrap">
+        <figure class="biodata-foto-card" id="biodataFotoCard">
+          <img id="biodataFoto" src="assets/foto/foto_profil_nabila.jpg" alt="Potret Nabila Revalia Andini" width="230" height="290">
+          <figcaption id="biodataCaption">Nabila Revalia Andini</figcaption>
+        </figure>
+        <dl id="biodataList" class="biodata-list"></dl>
+      </div>
+      <div id="favoritWrap"></div>
+    </section>
+
+    <!-- Galeri -->
+    <section id="galeri" class="blok">
+      <div class="section-head">
+        <h2>Galeri Foto</h2>
+        <p class="section-sub">Klik foto untuk memperbesar</p>
+      </div>
+      <div id="galeriGrid" class="galeri-grid"></div>
+    </section>
+
+    <!-- Tugas 1 - 5 -->
+    <div id="tugasWrap"></div>
+  </main>
+
+  <footer class="footer">
+    <p id="footerText"></p>
+  </footer>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" hidden>
+    <button class="lb-tutup" aria-label="Tutup foto">&times;</button>
+    <figure>
+      <img alt="">
+      <figcaption></figcaption>
+    </figure>
+  </div>
+
+  <script>
+    /* =========================================================
+       1. KONFIGURASI — DATA NABILA REVALIA ANDINI
+       ========================================================= */
+    const CONFIG = {
+      profil: {
+        brand: "NABILA REVALIA ANDINI",
+        prodi: "Sosial Ekonomi Perikanan · FPIK ULM",
+        nama: "NABILA REVALIA ANDINI",
+        tagline: "Mahasiswa Sosial Ekonomi Perikanan, FPIK Universitas Lambung Mangkurat. Kumpulan profil, galeri, dan tugas kuliah saya ada di halaman ini.",
+        fotoUtama: "assets/foto/foto_profil_nabila.jpg",
+        fotoAltNama: ["foto_profil_nabila", "foto_diri_nabila", "foto-profil"],
+        captionFotoBiodata: "Nabila Revalia Andini",
+        biodata: [
+          ["Nama lengkap", "Nabila Revalia Andini"],
+          ["NIM", "2410715120009"],
+          ["Tempat, tanggal lahir", "Banjarbaru, 28 April 2006"],
+          ["Program studi", "Sosial Ekonomi Perikanan"],
+          ["Kampus", "Fakultas Perikanan dan Ilmu Kelautan, Universitas Lambung Mangkurat"],
+          ["Alamat", "Komplek Pondok Kopi No. 6B, Banjarbaru"],
+          ["Email", "nabilaravalia008@gmail.com"],
+          ["Hobi", "Mendengarkan musik & menonton film"]
+        ],
+        favorit: {
+          lagu: {
+            judul: "Untuk Perempuan Yang Sedang Dalam Pelukan",
+            artis: "Payung Teduh",
+            youtubeId: "6L9RKe4PwY8"
+          },
+          film: {
+            judul: "Home Alone",
+            poster: "assets/foto/poster_home_alone.webp",
+            altNama: ["poster_home_alone", "home_alone", "home-alone"]
+          }
+        }
+      },
+
+      galeri: [
+        {
+          src: "assets/foto/foto_profil_nabila.jpg",
+          altNama: ["foto_profil_nabila", "foto_diri_nabila", "foto-profil"],
+          alt: "Potret Nabila Revalia Andini berkacamata dengan kerudung dan kardigan kuning pastel",
+          caption: "Potret Diri",
+          ket: "Foto profil Nabila Revalia Andini",
+          pos: "center 24%"
+        },
+        {
+          src: "assets/foto/iwak_kocak.jpg",
+          altNama: ["iwak_kocak", "teman-kuliah", "teman_kuliah"],
+          alt: "Foto bersama teman-teman kuliah di halaman kampus FPIK ULM",
+          caption: "Iwak Kocak Maba",
+          ket: "Momen kebersamaan di kampus",
+          pos: "center 32%"
+        },
+        {
+          src: "assets/foto/kampus_fpik_ulm.jpg",
+          altNama: ["kampus_fpik_ulm", "kampus"],
+          alt: "Lorong gedung kampus FPIK Universitas Lambung Mangkurat saat hujan",
+          caption: "Kampus FPIK ULM",
+          ket: "Suasana kampus saat hujan",
+          pos: "center 45%"
+        },
+        {
+          src: "assets/foto/foto_rumah.jpg",
+          altNama: ["foto_rumah", "rumah"],
+          alt: "Tampak depan rumah berwarna kuning pastel dengan pagar putih",
+          caption: "Foto Rumah",
+          ket: "Komplek Pondok Kopi No. 6B, Banjarbaru",
+          pos: "center center"
+        }
+      ],
+
+      tugas: [
+        {
+          no: 1,
+          judul: "BIODATA DIRI",
+          deskripsi: "Website biodata diri saya yang sudah dipublikasikan di GitHub Pages. Klik tombol di bawah untuk membukanya.",
+          item: [
+            { jenis: "link", judul: "Website Biodata Diri", url: "https://nabilaandini28.github.io/Nabila-Revalia-Andini/" }
+          ]
+        },
+        {
+          no: 2,
+          judul: "DATA DIRI TEMAN",
+          item: [
+            { jenis: "form",   judul: "Google Form", url: "https://docs.google.com/forms/d/e/1FAIpQLSfPPy07XdBjWNvOQRVjJ-RGY4T0AvWy4w4R68wv3zNihSM0Mg/viewform?usp=sharing&ouid=102976394600611127366" },
+            { jenis: "sheet",  judul: "Spreadsheet Jawaban", url: "https://docs.google.com/spreadsheets/d/e/2PACX-1vTmWp2s8MP11eLVNicDNXuoa0fuAdI0KebtCgY5EeL1cnWRfj4LKlpp1kOL9b4zz0Q_LN2BVnZJDfe9/pub?output=ods" },
+            { jenis: "looker", judul: "Visualisasi Looker Studio", url: "https://lookerstudio.google.com/embed/reporting/66f0d8ff-0a47-46c5-a738-05ce7f562a94/page/3q1DG" }
+          ]
+        },
+        {
+          no: 3,
+          judul: "ANALISIS KEPUASAN PENGGUNAAN DOMPET DIGITAL SHOPEEPAY",
+          item: [
+            { jenis: "form",   judul: "Google Form", url: "https://docs.google.com/forms/d/e/1FAIpQLSdweRWMeRkTwj4-hYV7gxNtWcL59GA4QtgWCTpwmKbuBKO9kQ/viewform" },
+            { jenis: "sheet",  judul: "Spreadsheet Jawaban", url: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQaW7qG12e8Epd33fWGhpfTjHEGSG9oWadkeLzMoBLJJril7iBGwfZ3ybzNIM2SopqA-soM3hkyX-Pt/pub?output=ods" },
+            { jenis: "looker", judul: "Visualisasi Looker Studio", url: "https://lookerstudio.google.com/embed/reporting/c006706b-a175-48d5-aa8e-0d752ffe09cd/page/ll1DG" },
+            { jenis: "excel",  judul: "Analisis PIECES (Excel)", url: "files/pieces-shopeepay.xlsx" }
+          ]
+        },
+        {
+          no: 4,
+          judul: "TUGAS AKHIR INDIVIDU",
+          bagian: [
+            {
+              judul: "DATA TAMU KELOMPOK",
+              item: [
+                { jenis: "form",   judul: "Google Form Data Tamu Kelompok", url: "https://docs.google.com/forms/d/e/1FAIpQLScW1ylBc68A6SwJ1bHPKueExU6WOpl_j5zKDWs2Lare1kP4iQ/viewform" },
+                { jenis: "sheet",  judul: "Spreadsheet Jawaban Data Tamu Kelompok", url: "https://docs.google.com/spreadsheets/d/e/2PACX-1vSsoOuLNB_kRUUeRrLgFs_oZ2AG5-bD9kieQUCO6DUPH6R70O08f2dUo6buHBbDzT1CcV-YFUjD67mC/pub?output=ods" },
+                { jenis: "looker", judul: "Visualisasi Data Looker Studio", url: "https://lookerstudio.google.com/embed/reporting/7e818ad3-cf63-4f89-a144-bba0e2c5db1e" }
+              ]
+            },
+            {
+              judul: "DATA AGENDA SURAT KELOMPOK",
+              item: [
+                { jenis: "form",   judul: "Google Form Data Agenda Surat", url: "https://docs.google.com/forms/d/e/1FAIpQLSffVTWBN17PswY4WufUhkv5bpZkxzCfbep0CGVtvXebRiECWg/viewform" },
+                { jenis: "sheet",  judul: "Spreadsheet Jawaban Data Agenda Surat", url: "https://docs.google.com/spreadsheets/d/e/2PACX-1vSp202zPDc9-i8mvsFUKWUeuxF5VSxoFwxJ7c472id1h72swQfDRVQ9VwTrEaqBcROd0mUdPQyTcOPH/pub?output=ods" },
+                { jenis: "looker", judul: "Visualisasi Data Looker Studio", url: "https://lookerstudio.google.com/embed/reporting/ff6b0bf5-75bb-42d9-97d4-788206c79265" }
+              ]
+            },
+            {
+              judul: "DATA NOTULEN RAPAT",
+              item: [
+                { jenis: "form",   judul: "Google Form Data Notulen Rapat", url: "https://docs.google.com/forms/d/e/1FAIpQLSeEyFY2bGhgDLc1KvUfIi8JW_lU4-QgyB7ietLjgzwVS2uZIw/viewform" },
+                { jenis: "sheet",  judul: "Spreadsheet Jawaban Data Notulen Rapat", url: "https://docs.google.com/spreadsheets/d/e/2PACX-1vTHasSy5VTEn587fQpCY5p6Pjh3ZwXYWD8IFT7G6GhqdTOn6w0t-tjF0dfYHkg7p2pKRRa2ZAFoDoZJ/pub?output=ods" },
+                { jenis: "looker", judul: "Visualisasi Data Looker Studio", url: "https://lookerstudio.google.com/embed/reporting/11f06dc9-1f59-47df-9e51-84bbe6f9a542/page/page_12345" }
+              ]
+            },
+            {
+              judul: "ANALISIS KEPUASAN TERHADAP DATA TAMU KELOMPOK, AGENDA SURAT, DAN NOTULEN RAPAT",
+              item: [
+                { jenis: "form",   judul: "Google Form Analisis Kepuasan", url: "https://docs.google.com/forms/d/e/1FAIpQLSftYtdEAmkSBXPqbB_U7Lt1IZGf0iBsi5Xae7GcgPMr1ebaPg/viewform" },
+                { jenis: "sheet",  judul: "Spreadsheet Jawaban", url: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQl6_5QymNUs8FpUGVQv_eJAqwbvNV-OrpkAckUSs0paP4XJqRRYW7q2eC1wWPYtYfM2tgVZCjGP9Vz/pub?output=ods" },
+                { jenis: "looker", judul: "Visualisasi Data Looker Studio", url: "https://lookerstudio.google.com/embed/reporting/66fbba34-36e3-403d-8156-a3865828eaf9/page/page_12345" }
+              ]
+            }
+          ]
+        },
+        {
+          no: 5,
+          judul: "TUGAS AKHIR KELOMPOK",
+          deskripsi: "Tugas akhir kelompok yang dipublikasikan oleh teman saya di GitHub.",
+          item: [
+            { jenis: "github", judul: "Repositori Tugas Akhir Kelompok", url: "" } // <-- Isi link repo GitHub kelompok
+          ]
+        }
+      ]
+    };
+
+    /* =========================================================
+       2. DATA TABEL PIECES SHOPEEPAY (FALLBACK PREVIEW OFFLINE)
+       ========================================================= */
+    const DATA_PIECES_SHOPEEPAY = {
+      "Ringkasan PIECES": [
+        ["Aspek PIECES", "Jumlah Skor (JSK)", "Rata-rata (JSK/JK)", "Persentase (%)", "Kategori"],
+        ["Performance", 222, "4.04", "80.73%", "Puas"],
+        ["Information", 234, "4.25", "85.09%", "Sangat Puas"],
+        ["Economy", 218, "3.96", "79.27%", "Puas"],
+        ["Control", 225, "4.09", "81.82%", "Puas"],
+        ["Efficiency", 232, "4.22", "84.36%", "Sangat Puas"],
+        ["Service", 223, "4.05", "81.09%", "Puas"],
+        ["Keseluruhan", 1354, "4.10", "82.06%", "Puas"]
+      ],
+      "Detail Skor (11 Responden)": [
+        ["Aspek / Penilaian", "STS (1)", "TS (2)", "N (3)", "S (4)", "SS (5)", "JSK"],
+        ["Performance - Pertanyaan 1", 0, 0, 0, 9, 2, 46],
+        ["Performance - Pertanyaan 2", 0, 0, 1, 7, 3, 46],
+        ["Performance - Pertanyaan 3", 0, 0, 4, 5, 2, 42],
+        ["Performance - Pertanyaan 4", 0, 0, 4, 6, 1, 41],
+        ["Performance - Pertanyaan 5", 0, 0, 0, 8, 3, 47],
+        ["Information - Pertanyaan 1", 0, 0, 0, 6, 5, 49],
+        ["Information - Pertanyaan 2", 0, 0, 0, 7, 4, 48],
+        ["Information - Pertanyaan 3", 0, 0, 0, 7, 4, 48],
+        ["Information - Pertanyaan 4", 0, 0, 1, 9, 1, 44],
+        ["Information - Pertanyaan 5", 0, 0, 1, 8, 2, 45],
+        ["Economy - Pertanyaan 1", 0, 0, 2, 6, 3, 45],
+        ["Economy - Pertanyaan 2", 0, 0, 2, 6, 3, 45],
+        ["Economy - Pertanyaan 3", 0, 0, 1, 8, 2, 45],
+        ["Economy - Pertanyaan 4", 0, 2, 2, 6, 1, 39],
+        ["Economy - Pertanyaan 5", 0, 0, 2, 7, 2, 44],
+        ["Control - Pertanyaan 1", 0, 0, 0, 8, 3, 47],
+        ["Control - Pertanyaan 2", 0, 0, 2, 6, 3, 45],
+        ["Control - Pertanyaan 3", 0, 0, 3, 6, 2, 43],
+        ["Control - Pertanyaan 4", 0, 0, 0, 9, 2, 46],
+        ["Control - Pertanyaan 5", 0, 0, 1, 9, 1, 44],
+        ["Efficiency - Pertanyaan 1", 0, 0, 0, 9, 2, 46],
+        ["Efficiency - Pertanyaan 2", 0, 0, 0, 9, 2, 46],
+        ["Efficiency - Pertanyaan 3", 0, 0, 0, 8, 3, 47],
+        ["Efficiency - Pertanyaan 4", 0, 0, 0, 8, 3, 47],
+        ["Efficiency - Pertanyaan 5", 0, 0, 0, 9, 2, 46],
+        ["Service - Pertanyaan 1", 0, 0, 2, 5, 4, 46],
+        ["Service - Pertanyaan 2", 0, 0, 2, 8, 1, 43],
+        ["Service - Pertanyaan 3", 0, 0, 1, 8, 2, 45],
+        ["Service - Pertanyaan 4", 0, 0, 0, 10, 1, 45],
+        ["Service - Pertanyaan 5", 0, 0, 2, 7, 2, 44]
+      ],
+      "Kategori Penilaian": [
+        ["Kategori", "Batas Bawah", "Batas Atas"],
+        ["Sangat Tidak Puas", "1.00", "1.80"],
+        ["Tidak Puas", "1.81", "2.60"],
+        ["Cukup Puas", "2.61", "3.40"],
+        ["Puas", "3.41", "4.20"],
+        ["Sangat Puas", "4.21", "5.00"]
+      ]
+    };
+
+    /* =========================================================
+       3. LOGIKA RENDER & FALLBACK FOTO OTOMATIS
+       ========================================================= */
+    const $ = (s, ctx = document) => ctx.querySelector(s);
+    const el = (tag, attrs = {}, ...kids) => {
+      const n = document.createElement(tag);
+      for (const [k, v] of Object.entries(attrs)) {
+        if (k === "class") n.className = v;
+        else if (k === "text") n.textContent = v;
+        else n.setAttribute(k, v);
+      }
+      kids.flat().forEach(c => c && n.append(c));
+      return n;
+    };
+
+    function svgInisial(teks, w = 400, h = 400) {
+      const ini = teks.trim().split(/\s+/).slice(0, 2).map(s => s[0]).join("").toUpperCase();
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}"><rect width="100%" height="100%" fill="#e6effd"/><text x="50%" y="52%" font-family="sans-serif" font-weight="bold" font-size="${Math.min(w, h) / 4}" fill="#5f88c7" text-anchor="middle" dominant-baseline="middle">${ini}</text></svg>`;
+      return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+    }
+
+    function pasangFallbackFoto(imgEl, srcAsli, altNama = [], labelInisial = "Foto", onPilihFile = null) {
+      const folder = ["assets/foto/", "img/", ""];
+      const ekstensi = [".jpg", ".jpeg", ".webp", ".png", ".JPG", ".JPEG"];
+      const daftar = [];
+
+      altNama.forEach(nama => {
+        folder.forEach(dir => {
+          ekstensi.forEach(ext => {
+            const path = `${dir}${nama}${ext}`;
+            if (path !== srcAsli && !daftar.includes(path)) daftar.push(path);
+          });
+        });
+      });
+
+      let i = 0;
+      imgEl.addEventListener("error", () => {
+        if (i < daftar.length) {
+          imgEl.src = daftar[i++];
+        } else if (!imgEl.dataset.fallbackDone) {
+          imgEl.dataset.fallbackDone = "1";
+          imgEl.src = svgInisial(labelInisial);
+
+          const host = imgEl.closest(".hero-foto-wrap, .biodata-foto-card, .galeri-item, .fav-film");
+          if (host && !host.querySelector(".foto-pick-box")) {
+            const input = el("input", { type: "file", accept: "image/*" });
+            const box = el("div", { class: "foto-pick-box" },
+              el("label", {}, "Pilih foto dari perangkat (Preview)", input)
+            );
+            box.addEventListener("click", e => e.stopPropagation());
+            input.addEventListener("change", () => {
+              const file = input.files[0];
+              if (!file) return;
+              const objUrl = URL.createObjectURL(file);
+              imgEl.src = objUrl;
+              box.remove();
+              if (onPilihFile) onPilihFile(objUrl);
+            });
+            host.append(box);
+          }
+        }
+      });
+    }
+
+    function embedUrl(jenis, url) {
+      try {
+        const u = new URL(url, location.href);
+        if (jenis === "form") {
+          if (!u.pathname.includes("/viewform")) {
+            u.pathname = u.pathname.replace(/\/(edit|viewform)?\/?$/, "/viewform");
+          }
+          u.searchParams.delete("usp");
+          u.searchParams.delete("ouid");
+          u.searchParams.set("embedded", "true");
+          return u.href;
+        }
+        if (jenis === "sheet") {
+          if (/\/pub(html)?$/.test(u.pathname)) {
+            u.pathname = u.pathname.replace(/\/pub(html)?$/, "/pubhtml");
+            u.search = "?widget=true&headers=false";
+            return u.href;
+          }
+          const id = u.pathname.match(/\/d\/([^/]+)/)?.[1];
+          return id ? `https://docs.google.com/spreadsheets/d/${id}/preview` : u.href;
+        }
+        if (jenis === "looker") {
+          u.hostname = "lookerstudio.google.com";
+          u.port = "";
+          if (!u.pathname.includes("/embed/")) {
+            u.pathname = u.pathname.replace("/reporting/", "/embed/reporting/");
+          }
+          return u.href;
+        }
+      } catch (e) {}
+      return url;
+    }
+
+    function bukaLink(jenis, url) {
+      try {
+        const u = new URL(url, location.href);
+        if (jenis === "form") { u.searchParams.delete("ouid"); u.searchParams.delete("usp"); }
+        if (jenis === "sheet" && /\/pub(html)?$/.test(u.pathname)) {
+          u.pathname = u.pathname.replace(/\/pub(html)?$/, "/pubhtml");
+          u.search = "";
+        }
+        if (jenis === "looker") {
+          u.hostname = "lookerstudio.google.com";
+          u.port = "";
+          u.pathname = u.pathname.replace("/embed/reporting/", "/reporting/");
+        }
+        return u.href;
+      } catch (e) {
+        return url;
+      }
+    }
+
+    function placeholder(item) {
+      return el("div", { class: "kosong" },
+        el("p", { text: `Belum ada tautan untuk "${item.judul}".` }),
+        el("p", {}, "Isi bagian ", el("code", { text: "url" }), " pada ", el("code", { text: "CONFIG.tugas" }), " di dalam index.html.")
+      );
+    }
+
+    function renderEmbed(item) {
+      if (!item.url) return placeholder(item);
+      const src = embedUrl(item.jenis, item.url);
+      const tinggi = item.tinggi || ({ form: 680, sheet: 540, looker: 620 }[item.jenis] || 580);
+      return el("div", { class: "embed", style: `--h:${tinggi}px` },
+        el("iframe", {
+          src, title: item.judul, loading: "lazy",
+          allowfullscreen: "", referrerpolicy: "no-referrer-when-downgrade"
+        })
+      );
+    }
+
+    function renderLink(item) {
+      if (!item.url) return placeholder(item);
+      let host = item.url;
+      try { host = new URL(item.url).hostname; } catch (e) {}
+      return el("div", { class: "gh" },
+        el("div", { class: "gh-head" },
+          el("strong", { text: host }),
+          el("a", { class: "btn btn-yellow", href: item.url, target: "_blank", rel: "noopener", text: "Buka Website" })
+        )
+      );
+    }
+
+    function renderGithub(item) {
+      if (!item.url) return placeholder(item);
+      const m = item.url.match(/github\.com\/([^/]+)\/([^/#?]+)/);
+      const nama = m ? `${m[1]}/${m[2].replace(/\.git$/, "")}` : item.url;
+      const isi = el("div", { class: "gh-isi", text: "Memuat README repositori..." });
+      const kotak = el("div", { class: "gh" },
+        el("div", { class: "gh-head" },
+          el("strong", { text: nama }),
+          el("a", { class: "btn btn-yellow", href: item.url, target: "_blank", rel: "noopener", text: "Buka di GitHub" })
+        ), isi
+      );
+
+      if (m) {
+        fetch(`https://api.github.com/repos/${nama}/readme`, {
+          headers: { Accept: "application/vnd.github.html+json" }
+        })
+          .then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })
+          .then(html => {
+            const doc = new DOMParser().parseFromString(html, "text/html");
+            doc.querySelectorAll("script,iframe,object,style").forEach(n => n.remove());
+            doc.querySelectorAll("*").forEach(n => [...n.attributes].forEach(a => {
+              if (a.name.startsWith("on")) n.removeAttribute(a.name);
+            }));
+            const base = `https://raw.githubusercontent.com/${nama}/HEAD/`;
+            doc.querySelectorAll("img").forEach(img => {
+              const s = img.getAttribute("src");
+              if (s && !/^(https?:|data:)/.test(s)) img.src = base + s.replace(/^\.?\//, "");
+            });
+            doc.querySelectorAll("a").forEach(a => { a.target = "_blank"; a.rel = "noopener"; });
+            isi.innerHTML = doc.body.innerHTML;
+          })
+          .catch(() => {
+            isi.textContent = "README tidak dapat dimuat otomatis. Gunakan tombol “Buka di GitHub”.";
+          });
+      }
+      return kotak;
+    }
+
+    let sheetJsMuat = null;
+    function muatSheetJs() {
+      if (window.XLSX) return Promise.resolve();
+      return sheetJsMuat || (sheetJsMuat = new Promise((ok, gagal) => {
+        const sc = el("script", { src: "https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js" });
+        sc.onload = ok;
+        sc.onerror = gagal;
+        document.head.append(sc);
+      }));
+    }
+
+    function renderTabelArray(box, sheetsObj, noteText = "") {
+      const names = Object.keys(sheetsObj);
+      const tabs = el("div", { class: "xl-tabs", role: "tablist" });
+      const isi = el("div", { class: "xl-isi" });
+
+      const tampil = idx => {
+        const rows = sheetsObj[names[idx]];
+        const table = el("table");
+        rows.forEach((row, rIdx) => {
+          const tr = el("tr");
+          row.forEach(cell => {
+            tr.append(el(rIdx === 0 ? "th" : "td", { text: String(cell ?? "") }));
+          });
+          table.append(tr);
+        });
+        isi.replaceChildren(table);
+        [...tabs.children].forEach((b, j) => b.setAttribute("aria-selected", j === idx));
+      };
+
+      names.forEach(n => tabs.append(el("button", { type: "button", role: "tab", text: n })));
+      tabs.addEventListener("click", e => {
+        const idx = [...tabs.children].indexOf(e.target);
+        if (idx >= 0) tampil(idx);
+      });
+
+      const children = [];
+      if (noteText) children.push(el("p", { class: "xl-note", text: noteText }));
+      children.push(tabs, isi);
+      box.replaceChildren(...children);
+      tampil(0);
+    }
+
+    function renderExcel(item) {
+      const box = el("div", { class: "xl" }, el("p", { class: "xl-status", text: "Memuat data Excel..." }));
+      if (!item.url || location.protocol === "file:") {
+        renderTabelArray(box, DATA_PIECES_SHOPEEPAY, "Menampilkan tabel Analisis PIECES ShopeePay (11 responden). Saat online di GitHub Pages, file Excel asli juga dimuat otomatis.");
+        return box;
+      }
+
+      Promise.all([
+        muatSheetJs(),
+        fetch(item.url).then(r => { if (!r.ok) throw new Error(r.status); return r.arrayBuffer(); })
+      ])
+        .then(([, buf]) => {
+          const wb = XLSX.read(buf, { type: "array" });
+          const tabs = el("div", { class: "xl-tabs", role: "tablist" });
+          const isi = el("div", { class: "xl-isi" });
+          const tampil = i => {
+            isi.innerHTML = XLSX.utils.sheet_to_html(wb.Sheets[wb.SheetNames[i]], { header: "", footer: "" });
+            isi.querySelectorAll("table").forEach(t => t.removeAttribute("id"));
+            [...tabs.children].forEach((b, j) => b.setAttribute("aria-selected", j === i));
+          };
+          wb.SheetNames.forEach(n => tabs.append(el("button", { type: "button", role: "tab", text: n })));
+          tabs.addEventListener("click", e => {
+            const idx = [...tabs.children].indexOf(e.target);
+            if (idx >= 0) tampil(idx);
+          });
+          box.replaceChildren(tabs, isi);
+          tampil(0);
+        })
+        .catch(() => {
+          renderTabelArray(box, DATA_PIECES_SHOPEEPAY, "Menampilkan tabel Analisis PIECES ShopeePay (mode preview lokal).");
+        });
+
+      return box;
+    }
+
+    function renderItem(item) {
+      const wrap = el("div", { class: "sub" });
+      const bar = el("div", { class: "sub-bar" }, el("h4", { text: item.judul }));
+      if (item.url && item.jenis !== "github" && item.jenis !== "link") {
+        bar.append(el("a", {
+          href: bukaLink(item.jenis, item.url),
+          target: "_blank",
+          rel: "noopener",
+          text: item.jenis === "excel" ? "Unduh file" : "Buka di tab baru"
+        }));
+      }
+      const konten = item.jenis === "github" ? renderGithub(item)
+        : item.jenis === "link" ? renderLink(item)
+        : item.jenis === "excel" ? renderExcel(item)
+        : renderEmbed(item);
+      wrap.append(bar, konten);
+      return wrap;
+    }
+
+    function bangun() {
+      const p = CONFIG.profil;
+      document.title = `${p.nama} | Profil & Tugas Kuliah`;
+      $("#brandName").textContent = p.brand;
+      $("#heroProdi").textContent = p.prodi;
+      $("#heroNama").textContent = p.nama;
+      $("#heroTagline").textContent = p.tagline;
+      $("#biodataCaption").textContent = p.captionFotoBiodata;
+      $("#footerText").textContent = `© ${new Date().getFullYear()} ${p.nama}`;
+
+      const heroFoto = $("#heroFoto");
+      const biodataFoto = $("#biodataFoto");
+      heroFoto.src = p.fotoUtama;
+      biodataFoto.src = p.fotoUtama;
+
+      pasangFallbackFoto(heroFoto, p.fotoUtama, p.fotoAltNama, p.nama, (url) => {
+        biodataFoto.src = url;
+        biodataFoto.closest(".biodata-foto-card")?.querySelector(".foto-pick-box")?.remove();
+      });
+      pasangFallbackFoto(biodataFoto, p.fotoUtama, p.fotoAltNama, p.nama, (url) => {
+        heroFoto.src = url;
+        heroFoto.closest(".hero-foto-wrap")?.querySelector(".foto-pick-box")?.remove();
+      });
+
+      $("#biodataList").append(...p.biodata.map(([k, v]) => [
+        el("dt", { text: k }),
+        el("dd", { text: v })
+      ]).flat());
+
+      // Favorit: Payung Teduh & Home Alone
+      const fav = p.favorit;
+      if (fav) {
+        const favGrid = el("div", { class: "favorit" });
+        if (fav.lagu) {
+          favGrid.append(el("div", { class: "fav-kartu fav-lagu" },
+            el("h3", { text: "Lagu Favorit" }),
+            el("p", { class: "fav-judul", text: `${fav.lagu.judul} · ${fav.lagu.artis}` }),
+            el("iframe", {
+              src: `https://www.youtube-nocookie.com/embed/${fav.lagu.youtubeId}`,
+              title: fav.lagu.judul, height: "215", loading: "lazy",
+              allow: "encrypted-media; picture-in-picture", allowfullscreen: ""
+            }),
+            el("p", { class: "fav-link" },
+              el("a", {
+                href: `https://www.youtube.com/watch?v=${fav.lagu.youtubeId}`,
+                target: "_blank", rel: "noopener",
+                text: "Tidak muncul? Buka lagunya di YouTube"
+              })
+            )
+          ));
+        }
+        if (fav.film) {
+          const imgFilm = el("img", { src: fav.film.poster, alt: `Poster ${fav.film.judul}`, loading: "lazy" });
+          pasangFallbackFoto(imgFilm, fav.film.poster, fav.film.altNama, fav.film.judul);
+          favGrid.append(el("div", { class: "fav-kartu fav-film" },
+            el("h3", { text: "Film Favorit" }),
+            imgFilm,
+            el("p", { class: "fav-judul", text: fav.film.judul })
+          ));
+        }
+        $("#favoritWrap").append(favGrid);
+      }
+
+      // Galeri
+      const galeriGrid = $("#galeriGrid");
+      galeriGrid.innerHTML = CONFIG.galeri.map((foto, i) => `
+        <figure class="galeri-item" data-index="${i}">
+          <img src="${foto.src}" alt="${foto.alt}" style="object-position: ${foto.pos};" loading="lazy">
+          <figcaption>${foto.caption}</figcaption>
+          <p class="galeri-ket">${foto.ket}</p>
+        </figure>
+      `).join("");
+
+      galeriGrid.querySelectorAll("img").forEach((img, i) => {
+        pasangFallbackFoto(img, CONFIG.galeri[i].src, CONFIG.galeri[i].altNama, CONFIG.galeri[i].caption);
+      });
+
+      // Lightbox
+      const lightbox = $("#lightbox");
+      const lbImg = $("img", lightbox);
+      const lbCap = $("figcaption", lightbox);
+      const lbTutup = $(".lb-tutup", lightbox);
+
+      galeriGrid.addEventListener("click", e => {
+        if (e.target.closest(".foto-pick-box")) return;
+        const card = e.target.closest(".galeri-item");
+        if (!card) return;
+        const foto = CONFIG.galeri[card.dataset.index];
+        lbImg.src = card.querySelector("img").currentSrc || foto.src;
+        lbImg.alt = foto.alt;
+        lbCap.textContent = `${foto.caption} — ${foto.ket}`;
+        lightbox.hidden = false;
+      });
+
+      lbTutup.addEventListener("click", () => (lightbox.hidden = true));
+      lightbox.addEventListener("click", e => { if (e.target === lightbox) lightbox.hidden = true; });
+      document.addEventListener("keydown", e => { if (e.key === "Escape" && !lightbox.hidden) lightbox.hidden = true; });
+
+      // Tugas 1 - 5
+      const tugasWrap = $("#tugasWrap");
+      CONFIG.tugas.forEach(t => {
+        const body = el("div", { class: "tugas-body" });
+        if (t.deskripsi) body.append(el("p", { class: "tugas-desc", text: t.deskripsi }));
+        (t.item || []).forEach(it => body.append(renderItem(it)));
+        (t.bagian || []).forEach((b, bi) => {
+          const bag = el("div", { class: "bagian" }, el("h3", { text: `${t.no}.${bi + 1} ${b.judul}` }));
+          b.item.forEach((it, ii) => bag.append(renderItem({ ...it, judul: `${t.no}.${bi + 1}.${ii + 1} ${it.judul}` })));
+          body.append(bag);
+        });
+
+        tugasWrap.append(el("section", { class: "tugas-blok", id: `tugas-${t.no}` },
+          el("div", { class: "tugas-head" },
+            el("div", { class: "tugas-no", text: t.no }),
+            el("h2", { text: t.judul })
+          ),
+          body
+        ));
+      });
+    }
+
+    bangun();
+  </script>
+</body>
+</html>
